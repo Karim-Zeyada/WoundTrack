@@ -111,5 +111,5 @@ On first launch, click the demo seed button in the UI (or call `POST /api/demo/s
 The four `<model>.json` metadata configs (`wound_type`, `burn_degree`, `ulcer_stage`, `segmentation`) are tracked in [`backend/models/`](backend/models/), while the `.onnx` weight files (~97–99 MB each) are excluded via `.gitignore` to keep the repository lightweight for GitHub.
 
 - **Option A — Re-train on Google Colab:** Follow [`data/README.md`](data/README.md) to run the 4 self-contained Colab notebooks and copy the exported `.onnx` + `.json` files into `backend/models/`.
-- **Option B — Download pre-trained weights:** If provided in the repository's **GitHub Releases**, download the four `.onnx` files and place them in `backend/models/`.
+- **Option B — Download pre-trained weights:** Download the four `.onnx` files (`wound_type.onnx`, `burn_degree.onnx`, `ulcer_stage.onnx`, `segmentation.onnx`) from [Release `v1.0.0`](https://github.com/Karim-Zeyada/WoundTrack/releases/tag/v1.0.0) and place them in `backend/models/` alongside the tracked `.json` metadata files.
 - **No-weights fallback:** If `.onnx` files are not present in `backend/models/`, the backend automatically falls back to classical OpenCV segmentation so the web app, calibration, tissue/redness analysis, tracking, and PDF export still work out of the box.
