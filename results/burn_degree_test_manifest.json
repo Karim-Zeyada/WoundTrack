@@ -1,0 +1,1073 @@
+[
+  {
+    "rel_path": "img985.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 1039,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img969.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 1026,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img468.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 1022,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img900.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 976,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img904.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 979,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img717.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 830,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1369.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 230,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img585.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 696,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img270.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 394,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1322.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 694,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img660.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 773,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img599.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 709,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img450.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 565,
+    "is_mixed": true
+  },
+  {
+    "rel_path": "img505.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 613,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img646.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 758,
+    "is_mixed": true
+  },
+  {
+    "rel_path": "img1174.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 101,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img698.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 810,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1157.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 88,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img138.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 239,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img117.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 96,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img171.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 305,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img536.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 645,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img767.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 865,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1346.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 214,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img909.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 982,
+    "is_mixed": true
+  },
+  {
+    "rel_path": "img1194.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 114,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1281.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 170,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img467.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 579,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img407.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 522,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img195.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 325,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img327.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 444,
+    "is_mixed": true
+  },
+  {
+    "rel_path": "img656.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 768,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1318.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 199,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img263.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 387,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img486.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 997,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img527.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 635,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img3.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 419,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img980.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 1036,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img685.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 798,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1257.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 155,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1005.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 6,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img770.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 868,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1161.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 93,
+    "is_mixed": true
+  },
+  {
+    "rel_path": "img523.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 631,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img998.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 1048,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img825.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 913,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img459.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 615,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1076.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 44,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img222.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 349,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1192.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 112,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img57.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 679,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1062.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 36,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img895.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 972,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img51.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 617,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img597.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 707,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img764.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 863,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1419.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 269,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1202.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 119,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img119.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 111,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img921.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 993,
+    "is_mixed": true
+  },
+  {
+    "rel_path": "img957.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 1019,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img463.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 575,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img198.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 327,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1398.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 251,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img300.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 786,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1044.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 27,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img256.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 380,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1221.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 132,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img992.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 1046,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img549.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 657,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1011.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 9,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img348.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 463,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img440.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 555,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img314.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 433,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1081.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 46,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img608.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 720,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img537.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 772,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img545.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 653,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img347.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 462,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img650.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 763,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img247.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 371,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img136.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 222,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img657.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 769,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img562.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 672,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img249.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 373,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img374.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 488,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img678.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 790,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1353.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 219,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img87.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 953,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img643.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 755,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img500.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 609,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img520.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 628,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img402.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 517,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img629.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 741,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img861.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 946,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img758.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 858,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1433.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 279,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img208.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 336,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img254.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 378,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img386.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 501,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img328.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 445,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img36.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 473,
+    "is_mixed": true
+  },
+  {
+    "rel_path": "img202.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 552,
+    "is_mixed": true
+  },
+  {
+    "rel_path": "img472.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 583,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img137.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 231,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img820.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 909,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img845.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 930,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1403.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 255,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img506.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 614,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img458.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 572,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img346.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 461,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img489.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 597,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img607.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 719,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img868.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 951,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1175.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 562,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img630.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 743,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1145.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 81,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1362.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 223,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img665.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 778,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1368.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 229,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1106.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 60,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img659.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 771,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img947.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 1011,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img309.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 428,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img129.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 177,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img580.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 691,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img847.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 932,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1230.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 410,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1321.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 414,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1211.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 124,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img805.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 897,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1067.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 38,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img206.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 632,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img127.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 164,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1074.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 42,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1288.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 176,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img53.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 638,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img783.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 879,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img48.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 590,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img214.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 341,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1136.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 77,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img326.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 443,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1352.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 218,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img354.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 468,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1025.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 16,
+    "is_mixed": true
+  },
+  {
+    "rel_path": "img559.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 668,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img120.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 117,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img693.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 806,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1050.jpg",
+    "label": "2nd degree burn",
+    "label_idx": 1,
+    "group_id": 30,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img1292.jpg",
+    "label": "3rd degree burn",
+    "label_idx": 2,
+    "group_id": 180,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img581.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 692,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img274.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 398,
+    "is_mixed": false
+  },
+  {
+    "rel_path": "img628.jpg",
+    "label": "1st degree burn",
+    "label_idx": 0,
+    "group_id": 740,
+    "is_mixed": false
+  }
+]

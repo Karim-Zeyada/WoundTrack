@@ -1,0 +1,2788 @@
+[
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0272.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0272.png",
+    "cohort": "wsnet",
+    "group_id": 1245,
+    "area_frac": 0.02426
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0742.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0742.png",
+    "cohort": "fusc",
+    "group_id": 2503,
+    "area_frac": 0.00213
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1079.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1079.png",
+    "cohort": "wsnet",
+    "group_id": 2011,
+    "area_frac": 0.00347
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0304.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0304.png",
+    "cohort": "fusc",
+    "group_id": 2270,
+    "area_frac": 0.0023
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0763.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0763.png",
+    "cohort": "fusc",
+    "group_id": 2511,
+    "area_frac": 0.06035
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0330.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0330.png",
+    "cohort": "fusc",
+    "group_id": 2286,
+    "area_frac": 0.00577
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0079.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0079.png",
+    "cohort": "fusc",
+    "group_id": 2149,
+    "area_frac": 0.00016
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1237.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1237.png",
+    "cohort": "fusc",
+    "group_id": 508,
+    "area_frac": 0.00314
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0063.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0063.png",
+    "cohort": "medetec",
+    "group_id": 664,
+    "area_frac": 0.11882
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0319.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0319.png",
+    "cohort": "wsnet",
+    "group_id": 1292,
+    "area_frac": 0.06906
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0058.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0058.png",
+    "cohort": "fusc",
+    "group_id": 2139,
+    "area_frac": 0.01218
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0243.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0243.png",
+    "cohort": "fusc",
+    "group_id": 2232,
+    "area_frac": 0.00158
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0361.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0361.png",
+    "cohort": "fusc",
+    "group_id": 2304,
+    "area_frac": 0.0
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0366.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0366.png",
+    "cohort": "wsnet",
+    "group_id": 1339,
+    "area_frac": 0.02861
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0839.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0839.png",
+    "cohort": "fusc",
+    "group_id": 2554,
+    "area_frac": 0.00061
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0117.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0117.png",
+    "cohort": "medetec",
+    "group_id": 718,
+    "area_frac": 0.14841
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0513.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0513.png",
+    "cohort": "fusc",
+    "group_id": 224,
+    "area_frac": 0.04088
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0379.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0379.png",
+    "cohort": "fusc",
+    "group_id": 2312,
+    "area_frac": 0.00679
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0208.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0208.png",
+    "cohort": "fusc",
+    "group_id": 2209,
+    "area_frac": 0.01051
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1025.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1025.png",
+    "cohort": "wsnet",
+    "group_id": 1962,
+    "area_frac": 0.04797
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0525.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0525.png",
+    "cohort": "fusc",
+    "group_id": 2378,
+    "area_frac": 0.0129
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0951.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0951.png",
+    "cohort": "fusc",
+    "group_id": 406,
+    "area_frac": 0.00207
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0122.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0122.png",
+    "cohort": "fusc",
+    "group_id": 2170,
+    "area_frac": 0.00582
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0809.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0809.png",
+    "cohort": "wsnet",
+    "group_id": 1781,
+    "area_frac": 0.2343
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0030.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0030.png",
+    "cohort": "fusc",
+    "group_id": 2126,
+    "area_frac": 0.01793
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0927.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0927.png",
+    "cohort": "wsnet",
+    "group_id": 1968,
+    "area_frac": 0.11612
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0901.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0901.png",
+    "cohort": "wsnet",
+    "group_id": 1859,
+    "area_frac": 0.01726
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0542.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0542.png",
+    "cohort": "fusc",
+    "group_id": 241,
+    "area_frac": 0.01265
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0333.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0333.png",
+    "cohort": "medetec",
+    "group_id": 933,
+    "area_frac": 0.01917
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1232.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1232.png",
+    "cohort": "fusc",
+    "group_id": 505,
+    "area_frac": 0.0078
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0462.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0462.png",
+    "cohort": "fusc",
+    "group_id": 2345,
+    "area_frac": 0.00352
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0539.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0539.png",
+    "cohort": "wsnet",
+    "group_id": 1512,
+    "area_frac": 0.31748
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0959.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0959.png",
+    "cohort": "fusc",
+    "group_id": 2622,
+    "area_frac": 0.01548
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0252.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0252.png",
+    "cohort": "medetec",
+    "group_id": 852,
+    "area_frac": 0.05641
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0836.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0836.png",
+    "cohort": "fusc",
+    "group_id": 358,
+    "area_frac": 0.00365
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0323.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0323.png",
+    "cohort": "fusc",
+    "group_id": 2282,
+    "area_frac": 0.0022
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0363.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0363.png",
+    "cohort": "medetec",
+    "group_id": 963,
+    "area_frac": 0.04809
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0590.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0590.png",
+    "cohort": "wsnet",
+    "group_id": 1563,
+    "area_frac": 0.12476
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0099.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0099.png",
+    "cohort": "wsnet",
+    "group_id": 1073,
+    "area_frac": 0.00407
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0661.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0661.png",
+    "cohort": "fusc",
+    "group_id": 2459,
+    "area_frac": 0.04155
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0862.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0862.png",
+    "cohort": "wsnet",
+    "group_id": 1824,
+    "area_frac": 0.13867
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0152.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0152.png",
+    "cohort": "fusc",
+    "group_id": 2183,
+    "area_frac": 0.00809
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0276.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0276.png",
+    "cohort": "fusc",
+    "group_id": 2251,
+    "area_frac": 0.00437
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1339.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1339.png",
+    "cohort": "fusc",
+    "group_id": 555,
+    "area_frac": 0.01086
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0466.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0466.png",
+    "cohort": "fusc",
+    "group_id": 205,
+    "area_frac": 0.00847
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0200.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0200.png",
+    "cohort": "fusc",
+    "group_id": 95,
+    "area_frac": 0.00379
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0037.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0037.png",
+    "cohort": "wsnet",
+    "group_id": 1011,
+    "area_frac": 0.00953
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1145.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1145.png",
+    "cohort": "wsnet",
+    "group_id": 2077,
+    "area_frac": 0.01719
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0211.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0211.png",
+    "cohort": "medetec",
+    "group_id": 811,
+    "area_frac": 0.02113
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0312.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0312.png",
+    "cohort": "fusc",
+    "group_id": 130,
+    "area_frac": 0.00165
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1046.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1046.png",
+    "cohort": "wsnet",
+    "group_id": 1983,
+    "area_frac": 0.0122
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0791.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0791.png",
+    "cohort": "fusc",
+    "group_id": 343,
+    "area_frac": 0.02326
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0624.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0624.png",
+    "cohort": "fusc",
+    "group_id": 2436,
+    "area_frac": 0.00473
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0733.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0733.png",
+    "cohort": "wsnet",
+    "group_id": 1705,
+    "area_frac": 0.03277
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0485.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0485.png",
+    "cohort": "fusc",
+    "group_id": 2635,
+    "area_frac": 0.00137
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0706.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0706.png",
+    "cohort": "wsnet",
+    "group_id": 1678,
+    "area_frac": 0.01233
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0887.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0887.png",
+    "cohort": "fusc",
+    "group_id": 376,
+    "area_frac": 0.04493
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0975.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0975.png",
+    "cohort": "fusc",
+    "group_id": 2630,
+    "area_frac": 0.00456
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0997.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0997.png",
+    "cohort": "wsnet",
+    "group_id": 1938,
+    "area_frac": 0.05654
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0900.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0900.png",
+    "cohort": "wsnet",
+    "group_id": 1858,
+    "area_frac": 0.03545
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0350.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0350.png",
+    "cohort": "wsnet",
+    "group_id": 1323,
+    "area_frac": 0.01646
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0090.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0090.png",
+    "cohort": "fusc",
+    "group_id": 2154,
+    "area_frac": 0.01033
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0798.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0798.png",
+    "cohort": "wsnet",
+    "group_id": 1770,
+    "area_frac": 0.02658
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0433.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0433.png",
+    "cohort": "fusc",
+    "group_id": 187,
+    "area_frac": 0.00246
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0017.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0017.png",
+    "cohort": "medetec",
+    "group_id": 618,
+    "area_frac": 0.00394
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0183.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0183.png",
+    "cohort": "medetec",
+    "group_id": 783,
+    "area_frac": 0.05538
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0079.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0079.png",
+    "cohort": "wsnet",
+    "group_id": 1053,
+    "area_frac": 0.00352
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1128.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1128.png",
+    "cohort": "wsnet",
+    "group_id": 2060,
+    "area_frac": 0.15439
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0985.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0985.png",
+    "cohort": "fusc",
+    "group_id": 418,
+    "area_frac": 0.03134
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0228.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0228.png",
+    "cohort": "wsnet",
+    "group_id": 1201,
+    "area_frac": 0.00553
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0926.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0926.png",
+    "cohort": "wsnet",
+    "group_id": 1881,
+    "area_frac": 0.00199
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0320.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0320.png",
+    "cohort": "medetec",
+    "group_id": 920,
+    "area_frac": 0.06134
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1148.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1148.png",
+    "cohort": "wsnet",
+    "group_id": 2080,
+    "area_frac": 0.01212
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0962.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0962.png",
+    "cohort": "fusc",
+    "group_id": 410,
+    "area_frac": 0.0124
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0071.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0071.png",
+    "cohort": "fusc",
+    "group_id": 2146,
+    "area_frac": 9e-05
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0381.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0381.png",
+    "cohort": "fusc",
+    "group_id": 159,
+    "area_frac": 0.01007
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1083.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1083.png",
+    "cohort": "fusc",
+    "group_id": 2249,
+    "area_frac": 0.00478
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0802.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0802.png",
+    "cohort": "wsnet",
+    "group_id": 1774,
+    "area_frac": 0.07062
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0729.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0729.png",
+    "cohort": "wsnet",
+    "group_id": 1701,
+    "area_frac": 0.00686
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0286.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0286.png",
+    "cohort": "medetec",
+    "group_id": 886,
+    "area_frac": 0.04106
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1101.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1101.png",
+    "cohort": "fusc",
+    "group_id": 459,
+    "area_frac": 0.00189
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0853.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0853.png",
+    "cohort": "fusc",
+    "group_id": 2563,
+    "area_frac": 0.0034
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1358.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1358.png",
+    "cohort": "fusc",
+    "group_id": 563,
+    "area_frac": 0.00321
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0980.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0980.png",
+    "cohort": "wsnet",
+    "group_id": 1926,
+    "area_frac": 0.01361
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0022.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0022.png",
+    "cohort": "wsnet",
+    "group_id": 996,
+    "area_frac": 0.02245
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1113.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1113.png",
+    "cohort": "wsnet",
+    "group_id": 2045,
+    "area_frac": 0.17702
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0895.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0895.png",
+    "cohort": "wsnet",
+    "group_id": 1853,
+    "area_frac": 0.01444
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0394.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0394.png",
+    "cohort": "fusc",
+    "group_id": 166,
+    "area_frac": 0.04428
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0468.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0468.png",
+    "cohort": "wsnet",
+    "group_id": 1441,
+    "area_frac": 0.01047
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0509.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0509.png",
+    "cohort": "fusc",
+    "group_id": 2370,
+    "area_frac": 0.0065
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0483.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0483.png",
+    "cohort": "wsnet",
+    "group_id": 1456,
+    "area_frac": 0.10197
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0799.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0799.png",
+    "cohort": "wsnet",
+    "group_id": 1771,
+    "area_frac": 0.10423
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0044.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0044.png",
+    "cohort": "fusc",
+    "group_id": 21,
+    "area_frac": 0.00353
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1475.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1475.png",
+    "cohort": "fusc",
+    "group_id": 600,
+    "area_frac": 0.00222
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0497.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0497.png",
+    "cohort": "fusc",
+    "group_id": 2363,
+    "area_frac": 0.00394
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0978.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0978.png",
+    "cohort": "fusc",
+    "group_id": 2633,
+    "area_frac": 0.00339
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0647.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0647.png",
+    "cohort": "wsnet",
+    "group_id": 1620,
+    "area_frac": 0.17392
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0913.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0913.png",
+    "cohort": "fusc",
+    "group_id": 392,
+    "area_frac": 0.00442
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0899.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0899.png",
+    "cohort": "fusc",
+    "group_id": 384,
+    "area_frac": 0.0
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0193.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0193.png",
+    "cohort": "fusc",
+    "group_id": 91,
+    "area_frac": 0.01752
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1086.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1086.png",
+    "cohort": "wsnet",
+    "group_id": 2018,
+    "area_frac": 0.01571
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1460.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1460.png",
+    "cohort": "fusc",
+    "group_id": 592,
+    "area_frac": 0.00682
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0364.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0364.png",
+    "cohort": "wsnet",
+    "group_id": 1337,
+    "area_frac": 0.07338
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0923.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0923.png",
+    "cohort": "wsnet",
+    "group_id": 1888,
+    "area_frac": 0.08265
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0910.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0910.png",
+    "cohort": "fusc",
+    "group_id": 391,
+    "area_frac": 0.00213
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0402.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0402.png",
+    "cohort": "wsnet",
+    "group_id": 1375,
+    "area_frac": 0.0373
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0903.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0903.png",
+    "cohort": "wsnet",
+    "group_id": 1861,
+    "area_frac": 0.0749
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0184.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0184.png",
+    "cohort": "fusc",
+    "group_id": 85,
+    "area_frac": 0.00795
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0789.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0789.png",
+    "cohort": "fusc",
+    "group_id": 2523,
+    "area_frac": 0.00117
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0130.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0130.png",
+    "cohort": "wsnet",
+    "group_id": 1104,
+    "area_frac": 0.03456
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0808.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0808.png",
+    "cohort": "fusc",
+    "group_id": 2535,
+    "area_frac": 0.00835
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0203.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0203.png",
+    "cohort": "fusc",
+    "group_id": 2206,
+    "area_frac": 0.02803
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0039.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0039.png",
+    "cohort": "wsnet",
+    "group_id": 1013,
+    "area_frac": 0.00144
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0653.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0653.png",
+    "cohort": "fusc",
+    "group_id": 282,
+    "area_frac": 0.00082
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0900.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0900.png",
+    "cohort": "fusc",
+    "group_id": 385,
+    "area_frac": 0.02275
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0357.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0357.png",
+    "cohort": "fusc",
+    "group_id": 2302,
+    "area_frac": 0.00768
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1220.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1220.png",
+    "cohort": "fusc",
+    "group_id": 502,
+    "area_frac": 0.00963
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0507.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0507.png",
+    "cohort": "wsnet",
+    "group_id": 1480,
+    "area_frac": 0.0172
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0406.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0406.png",
+    "cohort": "fusc",
+    "group_id": 2322,
+    "area_frac": 0.00212
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0029.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0029.png",
+    "cohort": "wsnet",
+    "group_id": 1003,
+    "area_frac": 0.01919
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0818.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0818.png",
+    "cohort": "wsnet",
+    "group_id": 1790,
+    "area_frac": 0.09752
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0573.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0573.png",
+    "cohort": "wsnet",
+    "group_id": 1546,
+    "area_frac": 0.04907
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0930.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0930.png",
+    "cohort": "fusc",
+    "group_id": 2602,
+    "area_frac": 0.0068
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0562.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0562.png",
+    "cohort": "fusc",
+    "group_id": 2398,
+    "area_frac": 0.00663
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0219.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0219.png",
+    "cohort": "wsnet",
+    "group_id": 1192,
+    "area_frac": 0.03307
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0314.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0314.png",
+    "cohort": "medetec",
+    "group_id": 914,
+    "area_frac": 0.03651
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0525.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0525.png",
+    "cohort": "wsnet",
+    "group_id": 1498,
+    "area_frac": 0.01611
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0921.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0921.png",
+    "cohort": "wsnet",
+    "group_id": 1963,
+    "area_frac": 0.00698
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0086.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0086.png",
+    "cohort": "fusc",
+    "group_id": 2153,
+    "area_frac": 0.03133
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0076.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0076.png",
+    "cohort": "fusc",
+    "group_id": 34,
+    "area_frac": 0.01088
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0192.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0192.png",
+    "cohort": "wsnet",
+    "group_id": 1165,
+    "area_frac": 0.05894
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0524.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0524.png",
+    "cohort": "fusc",
+    "group_id": 2377,
+    "area_frac": 0.00238
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0690.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0690.png",
+    "cohort": "wsnet",
+    "group_id": 1663,
+    "area_frac": 0.05192
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0368.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0368.png",
+    "cohort": "medetec",
+    "group_id": 968,
+    "area_frac": 0.01112
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0712.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0712.png",
+    "cohort": "wsnet",
+    "group_id": 1684,
+    "area_frac": 0.00826
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0522.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0522.png",
+    "cohort": "fusc",
+    "group_id": 230,
+    "area_frac": 0.00383
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0003.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0003.png",
+    "cohort": "wsnet",
+    "group_id": 977,
+    "area_frac": 0.02112
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0415.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0415.png",
+    "cohort": "wsnet",
+    "group_id": 1388,
+    "area_frac": 0.01568
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0007.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0007.png",
+    "cohort": "wsnet",
+    "group_id": 981,
+    "area_frac": 0.03837
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0485.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0485.png",
+    "cohort": "wsnet",
+    "group_id": 1458,
+    "area_frac": 0.00296
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1020.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1020.png",
+    "cohort": "wsnet",
+    "group_id": 1957,
+    "area_frac": 0.0268
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0001.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0001.png",
+    "cohort": "medetec",
+    "group_id": 602,
+    "area_frac": 0.00629
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0211.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0211.png",
+    "cohort": "wsnet",
+    "group_id": 1184,
+    "area_frac": 0.01949
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0457.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0457.png",
+    "cohort": "fusc",
+    "group_id": 201,
+    "area_frac": 0.0
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1131.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1131.png",
+    "cohort": "fusc",
+    "group_id": 472,
+    "area_frac": 0.00223
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0528.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0528.png",
+    "cohort": "fusc",
+    "group_id": 233,
+    "area_frac": 0.00159
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0357.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0357.png",
+    "cohort": "wsnet",
+    "group_id": 1330,
+    "area_frac": 0.0146
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0091.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0091.png",
+    "cohort": "fusc",
+    "group_id": 2155,
+    "area_frac": 0.00552
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0190.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0190.png",
+    "cohort": "medetec",
+    "group_id": 790,
+    "area_frac": 0.1229
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0581.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0581.png",
+    "cohort": "wsnet",
+    "group_id": 1554,
+    "area_frac": 0.07663
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0806.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0806.png",
+    "cohort": "fusc",
+    "group_id": 2534,
+    "area_frac": 0.02788
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0679.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0679.png",
+    "cohort": "fusc",
+    "group_id": 2467,
+    "area_frac": 0.00385
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0293.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0293.png",
+    "cohort": "fusc",
+    "group_id": 565,
+    "area_frac": 0.00245
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0574.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0574.png",
+    "cohort": "fusc",
+    "group_id": 252,
+    "area_frac": 0.02317
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0927.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0927.png",
+    "cohort": "fusc",
+    "group_id": 397,
+    "area_frac": 0.00331
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0782.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0782.png",
+    "cohort": "fusc",
+    "group_id": 339,
+    "area_frac": 0.00249
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0961.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0961.png",
+    "cohort": "fusc",
+    "group_id": 2623,
+    "area_frac": 0.0028
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0176.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0176.png",
+    "cohort": "fusc",
+    "group_id": 2193,
+    "area_frac": 0.0463
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1055.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1055.png",
+    "cohort": "wsnet",
+    "group_id": 1990,
+    "area_frac": 0.06155
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0996.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0996.png",
+    "cohort": "fusc",
+    "group_id": 2644,
+    "area_frac": 0.00045
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0017.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0017.png",
+    "cohort": "wsnet",
+    "group_id": 991,
+    "area_frac": 0.04603
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0436.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0436.png",
+    "cohort": "fusc",
+    "group_id": 189,
+    "area_frac": 0.02083
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1101.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1101.png",
+    "cohort": "wsnet",
+    "group_id": 2033,
+    "area_frac": 0.00294
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0954.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0954.png",
+    "cohort": "wsnet",
+    "group_id": 1902,
+    "area_frac": 0.01364
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0193.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0193.png",
+    "cohort": "wsnet",
+    "group_id": 1166,
+    "area_frac": 0.07943
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1115.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1115.png",
+    "cohort": "fusc",
+    "group_id": 466,
+    "area_frac": 0.0032
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1134.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1134.png",
+    "cohort": "wsnet",
+    "group_id": 2066,
+    "area_frac": 0.00567
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0455.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0455.png",
+    "cohort": "wsnet",
+    "group_id": 1428,
+    "area_frac": 0.06429
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0863.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0863.png",
+    "cohort": "fusc",
+    "group_id": 2571,
+    "area_frac": 0.0009
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0330.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0330.png",
+    "cohort": "wsnet",
+    "group_id": 1303,
+    "area_frac": 0.2839
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0329.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0329.png",
+    "cohort": "wsnet",
+    "group_id": 1302,
+    "area_frac": 0.00267
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0096.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0096.png",
+    "cohort": "fusc",
+    "group_id": 2637,
+    "area_frac": 0.00226
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0325.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0325.png",
+    "cohort": "fusc",
+    "group_id": 2283,
+    "area_frac": 0.00104
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0150.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0150.png",
+    "cohort": "medetec",
+    "group_id": 750,
+    "area_frac": 0.05154
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1126.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1126.png",
+    "cohort": "wsnet",
+    "group_id": 2058,
+    "area_frac": 0.08698
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1104.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1104.png",
+    "cohort": "wsnet",
+    "group_id": 2036,
+    "area_frac": 0.03633
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0295.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0295.png",
+    "cohort": "medetec",
+    "group_id": 895,
+    "area_frac": 0.00542
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0777.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0777.png",
+    "cohort": "fusc",
+    "group_id": 337,
+    "area_frac": 0.01621
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0594.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0594.png",
+    "cohort": "wsnet",
+    "group_id": 1567,
+    "area_frac": 0.04522
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0352.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0352.png",
+    "cohort": "medetec",
+    "group_id": 952,
+    "area_frac": 0.02089
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1281.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1281.png",
+    "cohort": "fusc",
+    "group_id": 524,
+    "area_frac": 0.00984
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0271.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0271.png",
+    "cohort": "wsnet",
+    "group_id": 1244,
+    "area_frac": 0.01029
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0940.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0940.png",
+    "cohort": "wsnet",
+    "group_id": 1890,
+    "area_frac": 0.04747
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0186.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0186.png",
+    "cohort": "fusc",
+    "group_id": 87,
+    "area_frac": 0.01909
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1342.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1342.png",
+    "cohort": "fusc",
+    "group_id": 556,
+    "area_frac": 0.01446
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0203.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0203.png",
+    "cohort": "medetec",
+    "group_id": 803,
+    "area_frac": 0.03738
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0307.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0307.png",
+    "cohort": "fusc",
+    "group_id": 2273,
+    "area_frac": 0.04058
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0245.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0245.png",
+    "cohort": "medetec",
+    "group_id": 845,
+    "area_frac": 0.00862
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0060.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0060.png",
+    "cohort": "fusc",
+    "group_id": 27,
+    "area_frac": 0.00167
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0796.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0796.png",
+    "cohort": "fusc",
+    "group_id": 2528,
+    "area_frac": 0.03114
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0040.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0040.png",
+    "cohort": "wsnet",
+    "group_id": 1014,
+    "area_frac": 0.01489
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0800.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0800.png",
+    "cohort": "fusc",
+    "group_id": 347,
+    "area_frac": 0.00057
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0260.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0260.png",
+    "cohort": "wsnet",
+    "group_id": 1233,
+    "area_frac": 0.00788
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1239.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1239.png",
+    "cohort": "fusc",
+    "group_id": 510,
+    "area_frac": 0.00505
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0673.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0673.png",
+    "cohort": "wsnet",
+    "group_id": 1646,
+    "area_frac": 0.29021
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0398.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0398.png",
+    "cohort": "wsnet",
+    "group_id": 1371,
+    "area_frac": 0.00727
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0945.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0945.png",
+    "cohort": "wsnet",
+    "group_id": 1895,
+    "area_frac": 0.013
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0051.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0051.png",
+    "cohort": "medetec",
+    "group_id": 652,
+    "area_frac": 0.1076
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0324.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0324.png",
+    "cohort": "fusc",
+    "group_id": 134,
+    "area_frac": 0.02935
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0540.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0540.png",
+    "cohort": "fusc",
+    "group_id": 2385,
+    "area_frac": 0.01166
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0471.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0471.png",
+    "cohort": "fusc",
+    "group_id": 206,
+    "area_frac": 0.00274
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0180.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0180.png",
+    "cohort": "medetec",
+    "group_id": 780,
+    "area_frac": 0.18761
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1012.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1012.png",
+    "cohort": "wsnet",
+    "group_id": 1949,
+    "area_frac": 0.0485
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0976.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0976.png",
+    "cohort": "wsnet",
+    "group_id": 1922,
+    "area_frac": 0.0897
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0202.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0202.png",
+    "cohort": "fusc",
+    "group_id": 2205,
+    "area_frac": 0.00147
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0891.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0891.png",
+    "cohort": "fusc",
+    "group_id": 378,
+    "area_frac": 0.00949
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0902.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0902.png",
+    "cohort": "wsnet",
+    "group_id": 1860,
+    "area_frac": 0.12539
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0922.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0922.png",
+    "cohort": "wsnet",
+    "group_id": 1965,
+    "area_frac": 0.04394
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0361.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0361.png",
+    "cohort": "wsnet",
+    "group_id": 1334,
+    "area_frac": 0.01003
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0217.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0217.png",
+    "cohort": "wsnet",
+    "group_id": 1190,
+    "area_frac": 0.04877
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0281.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0281.png",
+    "cohort": "fusc",
+    "group_id": 2255,
+    "area_frac": 0.0
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0965.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0965.png",
+    "cohort": "wsnet",
+    "group_id": 1913,
+    "area_frac": 0.00993
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0759.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0759.png",
+    "cohort": "fusc",
+    "group_id": 330,
+    "area_frac": 0.03692
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0488.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0488.png",
+    "cohort": "fusc",
+    "group_id": 216,
+    "area_frac": 0.00624
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0149.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0149.png",
+    "cohort": "medetec",
+    "group_id": 749,
+    "area_frac": 0.19651
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0790.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0790.png",
+    "cohort": "fusc",
+    "group_id": 2524,
+    "area_frac": 0.00165
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0902.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0902.png",
+    "cohort": "fusc",
+    "group_id": 387,
+    "area_frac": 0.00157
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1168.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1168.png",
+    "cohort": "fusc",
+    "group_id": 484,
+    "area_frac": 0.0023
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0280.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0280.png",
+    "cohort": "fusc",
+    "group_id": 2254,
+    "area_frac": 0.00129
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0832.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0832.png",
+    "cohort": "fusc",
+    "group_id": 2551,
+    "area_frac": 0.0
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0089.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0089.png",
+    "cohort": "fusc",
+    "group_id": 40,
+    "area_frac": 0.00983
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1045.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1045.png",
+    "cohort": "wsnet",
+    "group_id": 1982,
+    "area_frac": 0.01419
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0279.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0279.png",
+    "cohort": "wsnet",
+    "group_id": 1252,
+    "area_frac": 0.02589
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0522.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0522.png",
+    "cohort": "wsnet",
+    "group_id": 1495,
+    "area_frac": 0.07344
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0698.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0698.png",
+    "cohort": "fusc",
+    "group_id": 2479,
+    "area_frac": 0.0136
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0700.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0700.png",
+    "cohort": "wsnet",
+    "group_id": 1672,
+    "area_frac": 0.09127
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0115.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0115.png",
+    "cohort": "wsnet",
+    "group_id": 1089,
+    "area_frac": 0.0383
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0352.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0352.png",
+    "cohort": "fusc",
+    "group_id": 2298,
+    "area_frac": 0.00032
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0444.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0444.png",
+    "cohort": "fusc",
+    "group_id": 2338,
+    "area_frac": 0.00229
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0251.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0251.png",
+    "cohort": "fusc",
+    "group_id": 2236,
+    "area_frac": 0.00073
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0490.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0490.png",
+    "cohort": "wsnet",
+    "group_id": 1463,
+    "area_frac": 0.13532
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1396.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1396.png",
+    "cohort": "fusc",
+    "group_id": 573,
+    "area_frac": 0.00647
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0084.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0084.png",
+    "cohort": "wsnet",
+    "group_id": 1058,
+    "area_frac": 0.00808
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0685.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0685.png",
+    "cohort": "fusc",
+    "group_id": 295,
+    "area_frac": 0.0027
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1168.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1168.png",
+    "cohort": "wsnet",
+    "group_id": 2100,
+    "area_frac": 0.04607
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0906.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0906.png",
+    "cohort": "fusc",
+    "group_id": 2588,
+    "area_frac": 0.00066
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0449.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0449.png",
+    "cohort": "wsnet",
+    "group_id": 1422,
+    "area_frac": 0.00405
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0640.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0640.png",
+    "cohort": "fusc",
+    "group_id": 276,
+    "area_frac": 0.00158
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0536.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0536.png",
+    "cohort": "wsnet",
+    "group_id": 1509,
+    "area_frac": 0.03498
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0465.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0465.png",
+    "cohort": "fusc",
+    "group_id": 2347,
+    "area_frac": 0.02092
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0565.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0565.png",
+    "cohort": "wsnet",
+    "group_id": 1538,
+    "area_frac": 0.23038
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1115.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1115.png",
+    "cohort": "wsnet",
+    "group_id": 2047,
+    "area_frac": 0.0182
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0423.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0423.png",
+    "cohort": "wsnet",
+    "group_id": 1396,
+    "area_frac": 0.00276
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0298.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0298.png",
+    "cohort": "medetec",
+    "group_id": 898,
+    "area_frac": 0.08175
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1357.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1357.png",
+    "cohort": "fusc",
+    "group_id": 562,
+    "area_frac": 0.00741
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0588.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0588.png",
+    "cohort": "fusc",
+    "group_id": 258,
+    "area_frac": 0.00085
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0963.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0963.png",
+    "cohort": "wsnet",
+    "group_id": 1911,
+    "area_frac": 0.12171
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0740.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0740.png",
+    "cohort": "fusc",
+    "group_id": 317,
+    "area_frac": 0.00954
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0133.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0133.png",
+    "cohort": "wsnet",
+    "group_id": 1107,
+    "area_frac": 0.02928
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1194.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1194.png",
+    "cohort": "fusc",
+    "group_id": 492,
+    "area_frac": 0.00396
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0168.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0168.png",
+    "cohort": "fusc",
+    "group_id": 2190,
+    "area_frac": 0.00059
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0038.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0038.png",
+    "cohort": "wsnet",
+    "group_id": 1012,
+    "area_frac": 0.00821
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0161.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0161.png",
+    "cohort": "fusc",
+    "group_id": 2188,
+    "area_frac": 0.00675
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0432.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0432.png",
+    "cohort": "fusc",
+    "group_id": 2333,
+    "area_frac": 0.01093
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0942.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0942.png",
+    "cohort": "wsnet",
+    "group_id": 1892,
+    "area_frac": 0.05743
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0157.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0157.png",
+    "cohort": "medetec",
+    "group_id": 757,
+    "area_frac": 0.0513
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0043.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0043.png",
+    "cohort": "fusc",
+    "group_id": 20,
+    "area_frac": 0.00278
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0033.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0033.png",
+    "cohort": "wsnet",
+    "group_id": 1007,
+    "area_frac": 0.00279
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1021.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1021.png",
+    "cohort": "wsnet",
+    "group_id": 1958,
+    "area_frac": 0.01143
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0025.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0025.png",
+    "cohort": "medetec",
+    "group_id": 626,
+    "area_frac": 0.01368
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0084.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0084.png",
+    "cohort": "medetec",
+    "group_id": 685,
+    "area_frac": 0.03239
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0171.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0171.png",
+    "cohort": "wsnet",
+    "group_id": 1144,
+    "area_frac": 0.09474
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0674.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0674.png",
+    "cohort": "fusc",
+    "group_id": 2464,
+    "area_frac": 0.0407
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0935.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0935.png",
+    "cohort": "fusc",
+    "group_id": 401,
+    "area_frac": 0.07241
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0857.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0857.png",
+    "cohort": "fusc",
+    "group_id": 2566,
+    "area_frac": 0.01162
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0227.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0227.png",
+    "cohort": "wsnet",
+    "group_id": 1200,
+    "area_frac": 0.00504
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1136.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1136.png",
+    "cohort": "fusc",
+    "group_id": 474,
+    "area_frac": 0.00329
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0691.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0691.png",
+    "cohort": "wsnet",
+    "group_id": 1664,
+    "area_frac": 0.32106
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0504.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0504.png",
+    "cohort": "fusc",
+    "group_id": 2367,
+    "area_frac": 0.0094
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0925.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0925.png",
+    "cohort": "wsnet",
+    "group_id": 1880,
+    "area_frac": 0.01961
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1276.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1276.png",
+    "cohort": "fusc",
+    "group_id": 520,
+    "area_frac": 0.00598
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0011.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0011.png",
+    "cohort": "wsnet",
+    "group_id": 985,
+    "area_frac": 0.0203
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0303.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0303.png",
+    "cohort": "medetec",
+    "group_id": 903,
+    "area_frac": 0.05591
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1105.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1105.png",
+    "cohort": "wsnet",
+    "group_id": 2037,
+    "area_frac": 0.051
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0587.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0587.png",
+    "cohort": "wsnet",
+    "group_id": 1560,
+    "area_frac": 0.12463
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0137.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0137.png",
+    "cohort": "medetec",
+    "group_id": 738,
+    "area_frac": 0.08603
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0702.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0702.png",
+    "cohort": "wsnet",
+    "group_id": 1674,
+    "area_frac": 0.00624
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0702.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0702.png",
+    "cohort": "fusc",
+    "group_id": 2481,
+    "area_frac": 0.00619
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0286.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0286.png",
+    "cohort": "wsnet",
+    "group_id": 1259,
+    "area_frac": 0.01173
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0199.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0199.png",
+    "cohort": "medetec",
+    "group_id": 799,
+    "area_frac": 0.21851
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0671.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0671.png",
+    "cohort": "fusc",
+    "group_id": 2462,
+    "area_frac": 0.01875
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0225.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0225.png",
+    "cohort": "wsnet",
+    "group_id": 1198,
+    "area_frac": 0.01862
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0765.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0765.png",
+    "cohort": "wsnet",
+    "group_id": 1737,
+    "area_frac": 0.03669
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0774.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0774.png",
+    "cohort": "wsnet",
+    "group_id": 1746,
+    "area_frac": 0.0862
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0621.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0621.png",
+    "cohort": "fusc",
+    "group_id": 269,
+    "area_frac": 0.00059
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1100.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1100.png",
+    "cohort": "wsnet",
+    "group_id": 2032,
+    "area_frac": 0.00225
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0327.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0327.png",
+    "cohort": "medetec",
+    "group_id": 927,
+    "area_frac": 0.08675
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0475.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0475.png",
+    "cohort": "wsnet",
+    "group_id": 1448,
+    "area_frac": 0.0036
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1054.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1054.png",
+    "cohort": "fusc",
+    "group_id": 455,
+    "area_frac": 0.01076
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0636.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0636.png",
+    "cohort": "wsnet",
+    "group_id": 1609,
+    "area_frac": 0.00604
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0795.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0795.png",
+    "cohort": "fusc",
+    "group_id": 2527,
+    "area_frac": 0.00277
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0688.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0688.png",
+    "cohort": "wsnet",
+    "group_id": 1661,
+    "area_frac": 0.00711
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0292.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0292.png",
+    "cohort": "medetec",
+    "group_id": 892,
+    "area_frac": 0.10547
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0307.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0307.png",
+    "cohort": "wsnet",
+    "group_id": 1280,
+    "area_frac": 0.01892
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0384.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0384.png",
+    "cohort": "fusc",
+    "group_id": 161,
+    "area_frac": 0.00543
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0869.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0869.png",
+    "cohort": "wsnet",
+    "group_id": 1830,
+    "area_frac": 0.00893
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1412.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1412.png",
+    "cohort": "fusc",
+    "group_id": 577,
+    "area_frac": 0.0037
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0161.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0161.png",
+    "cohort": "wsnet",
+    "group_id": 1134,
+    "area_frac": 0.00491
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0844.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0844.png",
+    "cohort": "fusc",
+    "group_id": 2558,
+    "area_frac": 0.0092
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0431.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0431.png",
+    "cohort": "wsnet",
+    "group_id": 1404,
+    "area_frac": 0.06683
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0055.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0055.png",
+    "cohort": "medetec",
+    "group_id": 656,
+    "area_frac": 0.04501
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0571.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0571.png",
+    "cohort": "wsnet",
+    "group_id": 1544,
+    "area_frac": 0.00938
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0879.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0879.png",
+    "cohort": "wsnet",
+    "group_id": 1840,
+    "area_frac": 0.08257
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0572.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0572.png",
+    "cohort": "fusc",
+    "group_id": 2404,
+    "area_frac": 0.01688
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0061.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0061.png",
+    "cohort": "wsnet",
+    "group_id": 1035,
+    "area_frac": 0.01321
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0460.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0460.png",
+    "cohort": "wsnet",
+    "group_id": 1433,
+    "area_frac": 0.00737
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1087.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1087.png",
+    "cohort": "wsnet",
+    "group_id": 2019,
+    "area_frac": 0.01868
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0118.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0118.png",
+    "cohort": "medetec",
+    "group_id": 719,
+    "area_frac": 0.08974
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0212.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0212.png",
+    "cohort": "fusc",
+    "group_id": 98,
+    "area_frac": 0.00257
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0572.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0572.png",
+    "cohort": "wsnet",
+    "group_id": 1545,
+    "area_frac": 0.01943
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0975.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0975.png",
+    "cohort": "wsnet",
+    "group_id": 1921,
+    "area_frac": 0.12523
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0893.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0893.png",
+    "cohort": "fusc",
+    "group_id": 379,
+    "area_frac": 0.00259
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0909.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0909.png",
+    "cohort": "wsnet",
+    "group_id": 1867,
+    "area_frac": 0.01205
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0155.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0155.png",
+    "cohort": "medetec",
+    "group_id": 755,
+    "area_frac": 0.14904
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0409.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0409.png",
+    "cohort": "fusc",
+    "group_id": 2325,
+    "area_frac": 0.00309
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0350.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0350.png",
+    "cohort": "medetec",
+    "group_id": 950,
+    "area_frac": 0.00619
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0337.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0337.png",
+    "cohort": "wsnet",
+    "group_id": 1310,
+    "area_frac": 0.04605
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0832.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0832.png",
+    "cohort": "wsnet",
+    "group_id": 1799,
+    "area_frac": 0.01509
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0075.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0075.png",
+    "cohort": "medetec",
+    "group_id": 676,
+    "area_frac": 0.02673
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0188.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0188.png",
+    "cohort": "wsnet",
+    "group_id": 1161,
+    "area_frac": 0.13755
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0740.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0740.png",
+    "cohort": "wsnet",
+    "group_id": 1712,
+    "area_frac": 0.00748
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0054.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0054.png",
+    "cohort": "wsnet",
+    "group_id": 1028,
+    "area_frac": 0.01155
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1014.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1014.png",
+    "cohort": "wsnet",
+    "group_id": 1951,
+    "area_frac": 0.04005
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0075.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0075.png",
+    "cohort": "wsnet",
+    "group_id": 1049,
+    "area_frac": 0.01245
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0032.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0032.png",
+    "cohort": "fusc",
+    "group_id": 13,
+    "area_frac": 0.00854
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0258.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0258.png",
+    "cohort": "medetec",
+    "group_id": 858,
+    "area_frac": 0.10756
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1310.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1310.png",
+    "cohort": "fusc",
+    "group_id": 540,
+    "area_frac": 0.00195
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0101.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0101.png",
+    "cohort": "medetec",
+    "group_id": 702,
+    "area_frac": 0.08474
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0804.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0804.png",
+    "cohort": "fusc",
+    "group_id": 2532,
+    "area_frac": 0.00609
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0348.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0348.png",
+    "cohort": "medetec",
+    "group_id": 948,
+    "area_frac": 0.00541
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1010.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1010.png",
+    "cohort": "wsnet",
+    "group_id": 1947,
+    "area_frac": 0.11397
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0314.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0314.png",
+    "cohort": "fusc",
+    "group_id": 2276,
+    "area_frac": 0.00675
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0707.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0707.png",
+    "cohort": "wsnet",
+    "group_id": 1679,
+    "area_frac": 0.00419
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0022.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0022.png",
+    "cohort": "fusc",
+    "group_id": 2119,
+    "area_frac": 0.00087
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1198.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1198.png",
+    "cohort": "fusc",
+    "group_id": 2152,
+    "area_frac": 0.00383
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0736.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0736.png",
+    "cohort": "fusc",
+    "group_id": 315,
+    "area_frac": 0.0
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0296.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0296.png",
+    "cohort": "wsnet",
+    "group_id": 1269,
+    "area_frac": 0.01612
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0148.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0148.png",
+    "cohort": "fusc",
+    "group_id": 64,
+    "area_frac": 0.00235
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0677.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0677.png",
+    "cohort": "wsnet",
+    "group_id": 1650,
+    "area_frac": 0.00279
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0147.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0147.png",
+    "cohort": "medetec",
+    "group_id": 762,
+    "area_frac": 0.04655
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0375.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0375.png",
+    "cohort": "fusc",
+    "group_id": 2311,
+    "area_frac": 0.01303
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0540.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0540.png",
+    "cohort": "wsnet",
+    "group_id": 1513,
+    "area_frac": 0.04131
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0783.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0783.png",
+    "cohort": "wsnet",
+    "group_id": 1755,
+    "area_frac": 0.04235
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0763.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0763.png",
+    "cohort": "wsnet",
+    "group_id": 1735,
+    "area_frac": 0.05105
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0215.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0215.png",
+    "cohort": "medetec",
+    "group_id": 815,
+    "area_frac": 0.1241
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1125.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1125.png",
+    "cohort": "wsnet",
+    "group_id": 2057,
+    "area_frac": 0.06594
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0178.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0178.png",
+    "cohort": "medetec",
+    "group_id": 778,
+    "area_frac": 0.14631
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0128.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0128.png",
+    "cohort": "medetec",
+    "group_id": 729,
+    "area_frac": 0.00412
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0336.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0336.png",
+    "cohort": "wsnet",
+    "group_id": 1309,
+    "area_frac": 0.14473
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0420.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0420.png",
+    "cohort": "wsnet",
+    "group_id": 1393,
+    "area_frac": 0.06236
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0544.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0544.png",
+    "cohort": "fusc",
+    "group_id": 242,
+    "area_frac": 0.0036
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0029.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0029.png",
+    "cohort": "medetec",
+    "group_id": 630,
+    "area_frac": 0.06849
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1137.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1137.png",
+    "cohort": "wsnet",
+    "group_id": 2069,
+    "area_frac": 0.06528
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0558.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0558.png",
+    "cohort": "wsnet",
+    "group_id": 1531,
+    "area_frac": 0.05137
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0310.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0310.png",
+    "cohort": "medetec",
+    "group_id": 910,
+    "area_frac": 0.21778
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0792.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0792.png",
+    "cohort": "fusc",
+    "group_id": 2525,
+    "area_frac": 0.01819
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0354.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0354.png",
+    "cohort": "wsnet",
+    "group_id": 1327,
+    "area_frac": 0.02458
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0090.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0090.png",
+    "cohort": "medetec",
+    "group_id": 691,
+    "area_frac": 0.17602
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0362.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0362.png",
+    "cohort": "medetec",
+    "group_id": 962,
+    "area_frac": 0.09379
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0092.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0092.png",
+    "cohort": "wsnet",
+    "group_id": 1066,
+    "area_frac": 0.00475
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0456.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0456.png",
+    "cohort": "fusc",
+    "group_id": 200,
+    "area_frac": 0.00014
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0347.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0347.png",
+    "cohort": "medetec",
+    "group_id": 947,
+    "area_frac": 0.04894
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0110.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0110.png",
+    "cohort": "medetec",
+    "group_id": 711,
+    "area_frac": 0.2944
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0908.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0908.png",
+    "cohort": "fusc",
+    "group_id": 2589,
+    "area_frac": 0.0021
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0781.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0781.png",
+    "cohort": "fusc",
+    "group_id": 2519,
+    "area_frac": 0.0031
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0957.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0957.png",
+    "cohort": "fusc",
+    "group_id": 2620,
+    "area_frac": 0.00378
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1121.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1121.png",
+    "cohort": "wsnet",
+    "group_id": 2053,
+    "area_frac": 0.03799
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0218.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0218.png",
+    "cohort": "fusc",
+    "group_id": 2216,
+    "area_frac": 0.01612
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0278.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0278.png",
+    "cohort": "fusc",
+    "group_id": 121,
+    "area_frac": 0.00213
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0831.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0831.png",
+    "cohort": "wsnet",
+    "group_id": 1800,
+    "area_frac": 0.02296
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0718.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0718.png",
+    "cohort": "wsnet",
+    "group_id": 1690,
+    "area_frac": 0.06367
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0755.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0755.png",
+    "cohort": "wsnet",
+    "group_id": 1727,
+    "area_frac": 0.04465
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0062.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0062.png",
+    "cohort": "wsnet",
+    "group_id": 1036,
+    "area_frac": 0.00552
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0050.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0050.png",
+    "cohort": "fusc",
+    "group_id": 2134,
+    "area_frac": 0.0085
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0331.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0331.png",
+    "cohort": "medetec",
+    "group_id": 931,
+    "area_frac": 0.1951
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0666.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0666.png",
+    "cohort": "fusc",
+    "group_id": 288,
+    "area_frac": 0.01382
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0120.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0120.png",
+    "cohort": "wsnet",
+    "group_id": 1094,
+    "area_frac": 0.02095
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0461.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0461.png",
+    "cohort": "wsnet",
+    "group_id": 1434,
+    "area_frac": 0.10695
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0297.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0297.png",
+    "cohort": "medetec",
+    "group_id": 897,
+    "area_frac": 0.02001
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0151.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0151.png",
+    "cohort": "medetec",
+    "group_id": 751,
+    "area_frac": 0.02714
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0049.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0049.png",
+    "cohort": "medetec",
+    "group_id": 650,
+    "area_frac": 0.10412
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0234.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0234.png",
+    "cohort": "fusc",
+    "group_id": 2226,
+    "area_frac": 0.00051
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0082.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0082.png",
+    "cohort": "wsnet",
+    "group_id": 1056,
+    "area_frac": 0.04445
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0268.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0268.png",
+    "cohort": "medetec",
+    "group_id": 868,
+    "area_frac": 0.00777
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0517.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0517.png",
+    "cohort": "wsnet",
+    "group_id": 1490,
+    "area_frac": 0.03748
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0636.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0636.png",
+    "cohort": "fusc",
+    "group_id": 2301,
+    "area_frac": 0.02549
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0703.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0703.png",
+    "cohort": "fusc",
+    "group_id": 2482,
+    "area_frac": 0.00061
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_1106.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_1106.png",
+    "cohort": "wsnet",
+    "group_id": 2038,
+    "area_frac": 0.06714
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0427.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0427.png",
+    "cohort": "wsnet",
+    "group_id": 1400,
+    "area_frac": 0.00542
+  },
+  {
+    "rel_path": "data_wound_seg/test_images/fusc_0739.png",
+    "mask_rel_path": "data_wound_seg/test_masks/fusc_0739.png",
+    "cohort": "fusc",
+    "group_id": 2502,
+    "area_frac": 0.01157
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0985.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0985.png",
+    "cohort": "wsnet",
+    "group_id": 1929,
+    "area_frac": 0.01864
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0158.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0158.png",
+    "cohort": "wsnet",
+    "group_id": 1131,
+    "area_frac": 0.00117
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_1359.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_1359.png",
+    "cohort": "fusc",
+    "group_id": 564,
+    "area_frac": 0.0033
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0382.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0382.png",
+    "cohort": "wsnet",
+    "group_id": 1355,
+    "area_frac": 0.07201
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0153.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0153.png",
+    "cohort": "medetec",
+    "group_id": 753,
+    "area_frac": 0.05872
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/medetec_0181.png",
+    "mask_rel_path": "data_wound_seg/train_masks/medetec_0181.png",
+    "cohort": "medetec",
+    "group_id": 781,
+    "area_frac": 0.2016
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/fusc_0033.png",
+    "mask_rel_path": "data_wound_seg/train_masks/fusc_0033.png",
+    "cohort": "fusc",
+    "group_id": 14,
+    "area_frac": 0.00717
+  },
+  {
+    "rel_path": "data_wound_seg/train_images/wsnet_0676.png",
+    "mask_rel_path": "data_wound_seg/train_masks/wsnet_0676.png",
+    "cohort": "wsnet",
+    "group_id": 1649,
+    "area_frac": 0.03859
+  }
+]

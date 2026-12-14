@@ -1,0 +1,72 @@
+{
+  "labels": [
+    "wound"
+  ],
+  "architecture": "segformer_mit_b2",
+  "input_size": 512,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "threshold": 0.4,
+  "test_dice": 0.8796,
+  "test_iou": 0.8108,
+  "test_fg_dice": 0.8905,
+  "test_fg_iou": 0.8207,
+  "empty_mask_specificity": 0.1667,
+  "classical_fallback_test_dice": 0.146,
+  "cohort_metrics": {
+    "fusc": {
+      "count": 172,
+      "fg_count": 166,
+      "test_dice": 0.8593,
+      "test_iou": 0.775,
+      "fallback_dice": 0.0704
+    },
+    "medetec": {
+      "count": 56,
+      "fg_count": 56,
+      "test_dice": 0.9333,
+      "test_iou": 0.8864,
+      "fallback_dice": 0.2687
+    },
+    "wsnet": {
+      "count": 170,
+      "fg_count": 170,
+      "test_dice": 0.9069,
+      "test_iou": 0.8437,
+      "fallback_dice": 0.1793
+    }
+  },
+  "size_quartile_dice": {
+    "Q1 (Tiny)": 0.8029,
+    "Q2 (Small)": 0.891,
+    "Q3 (Med)": 0.9197,
+    "Q4 (Large)": 0.9484
+  },
+  "split_protocol": "unsupervised_md5_dihedral_phash6_emb096_cohort_group_stratified_85_15",
+  "cv_5fold_summary": {
+    "folds": 5,
+    "fg_dice_mean": 0.8859,
+    "fg_dice_std": 0.0033,
+    "fg_iou_mean": 0.8157
+  },
+  "backbone_comparison": {
+    "unetpp_convnext_tiny": {
+      "fg_dice_mean": 0.8824,
+      "fg_dice_std": 0.0047,
+      "fg_iou_mean": 0.8137
+    },
+    "segformer_mit_b2": {
+      "fg_dice_mean": 0.8859,
+      "fg_dice_std": 0.0033,
+      "fg_iou_mean": 0.8157
+    }
+  }
+}

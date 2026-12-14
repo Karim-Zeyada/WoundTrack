@@ -1,0 +1,75 @@
+{
+  "labels": [
+    "1st degree burn",
+    "2nd degree burn",
+    "3rd degree burn"
+  ],
+  "architecture": "caformer_s18.sail_in22k_ft_in1k_384",
+  "input_size": 384,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "temperature": 1.2515,
+  "best_val_macro_f1": 0.8148,
+  "test_acc": 0.7974,
+  "test_macro_f1": 0.7894,
+  "test_ece_raw": 0.0746,
+  "test_ece_calibrated": 0.0974,
+  "split_protocol": "unsupervised_md5_dihedral_phash6_emb095_group_stratified_85_15",
+  "cv_5fold_summary": {
+    "folds": 5,
+    "oof_acc": 0.8224,
+    "oof_macro_f1": 0.8148,
+    "fold_acc_mean": 0.8224,
+    "fold_acc_std": 0.0312,
+    "fold_f1_mean": 0.8146,
+    "fold_f1_std": 0.0289
+  },
+  "backbone_comparison": {
+    "convnextv2_tiny.fcmae_ft_in22k_in1k_384": {
+      "oof_acc": 0.8085,
+      "oof_macro_f1": 0.7999,
+      "fold_f1_mean": 0.7998,
+      "fold_f1_std": 0.0384
+    },
+    "caformer_s18.sail_in22k_ft_in1k_384": {
+      "oof_acc": 0.8224,
+      "oof_macro_f1": 0.8148,
+      "fold_f1_mean": 0.8146,
+      "fold_f1_std": 0.0289
+    }
+  },
+  "test_metrics": {
+    "support": 153,
+    "per_class": {
+      "1st degree burn": {
+        "precision": 0.8406,
+        "recall": 0.8657,
+        "f1": 0.8529,
+        "support": 67
+      },
+      "2nd degree burn": {
+        "precision": 0.7778,
+        "recall": 0.7119,
+        "f1": 0.7434,
+        "support": 59
+      },
+      "3rd degree burn": {
+        "precision": 0.7333,
+        "recall": 0.8148,
+        "f1": 0.7719,
+        "support": 27
+      }
+    }
+  },
+  "eval_protocol": "100_percent_uncropped_full_frame_production_matched",
+  "test_qwk": 0.7856,
+  "test_ordinal_mae": 0.2157
+}

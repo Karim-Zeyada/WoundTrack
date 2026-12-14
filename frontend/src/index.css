@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* WoundTrack design tokens — "clinical calm": warm paper neutrals, deep teal accent. */
+@theme {
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --color-canvas: oklch(0.985 0.004 85);
+  --color-surface: oklch(1 0 0);
+  --color-sunken: oklch(0.965 0.006 85);
+  --color-line: oklch(0.9 0.008 85);
+  --color-ink: oklch(0.24 0.02 210);
+  --color-muted: oklch(0.5 0.015 210);
+
+  --color-accent: oklch(0.52 0.09 188);
+  --color-accent-strong: oklch(0.44 0.085 188);
+  --color-accent-soft: oklch(0.95 0.03 188);
+
+  --color-ok: oklch(0.55 0.12 150);
+  --color-ok-soft: oklch(0.95 0.04 150);
+  --color-warn: oklch(0.62 0.13 70);
+  --color-warn-soft: oklch(0.96 0.05 80);
+  --color-danger: oklch(0.55 0.17 27);
+  --color-danger-soft: oklch(0.95 0.035 27);
+
+  --color-granulation: oklch(0.58 0.17 22);
+  --color-slough: oklch(0.82 0.13 90);
+  --color-necrotic: oklch(0.28 0.02 40);
+  --color-other: oklch(0.85 0.01 85);
+}
+
+html {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

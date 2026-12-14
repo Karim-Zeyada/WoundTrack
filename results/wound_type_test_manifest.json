@@ -1,0 +1,1310 @@
+[
+  {
+    "rel_path": "Wound_dataset copy/Abrasions/abrasions (68).jpg",
+    "label": "Abrasions",
+    "label_idx": 0,
+    "group_id": 60
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/107_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 311
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/99_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 485
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/45_1.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 414
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/76_3.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1125
+  },
+  {
+    "rel_path": "Wound_dataset copy/Normal/60.jpg",
+    "label": "Normal",
+    "label_idx": 6,
+    "group_id": 652
+  },
+  {
+    "rel_path": "Wound_dataset copy/Normal/44.jpg",
+    "label": "Normal",
+    "label_idx": 6,
+    "group_id": 634
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/26_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1316
+  },
+  {
+    "rel_path": "Wound_dataset copy/Cut/cut (1).jpg",
+    "label": "Cut",
+    "label_idx": 3,
+    "group_id": 257
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (89).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 178
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/75_1.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 792
+  },
+  {
+    "rel_path": "Wound_dataset copy/Normal/95.jpg",
+    "label": "Normal",
+    "label_idx": 6,
+    "group_id": 690
+  },
+  {
+    "rel_path": "Wound_dataset copy/Abrasions/abrasions (23).jpg",
+    "label": "Abrasions",
+    "label_idx": 0,
+    "group_id": 14
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/126_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 333
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/22_0.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 717
+  },
+  {
+    "rel_path": "Wound_dataset copy/Abrasions/abrasions (29).jpg",
+    "label": "Abrasions",
+    "label_idx": 0,
+    "group_id": 20
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/11_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 325
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/129_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 336
+  },
+  {
+    "rel_path": "Wound_dataset copy/Normal/57.jpg",
+    "label": "Normal",
+    "label_idx": 6,
+    "group_id": 648
+  },
+  {
+    "rel_path": "Wound_dataset copy/Normal/25.jpg",
+    "label": "Normal",
+    "label_idx": 6,
+    "group_id": 613
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/13_0.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 704
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (19).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 109
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/pressure-ulcer-on-foot-0032.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 895
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/undermining0010.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 985
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (52).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 140
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/129_2.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 338
+  },
+  {
+    "rel_path": "Wound_dataset copy/Normal/21.jpg",
+    "label": "Normal",
+    "label_idx": 6,
+    "group_id": 609
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/85_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1425
+  },
+  {
+    "rel_path": "Wound_dataset copy/Abrasions/abrasions (59).jpg",
+    "label": "Abrasions",
+    "label_idx": 0,
+    "group_id": 52
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/38_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1332
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/103_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 307
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/41_2.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1347
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/10_3.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 699
+  },
+  {
+    "rel_path": "Wound_dataset copy/Normal/61.jpg",
+    "label": "Normal",
+    "label_idx": 6,
+    "group_id": 653
+  },
+  {
+    "rel_path": "Wound_dataset copy/Abrasions/abrasions (43).jpg",
+    "label": "Abrasions",
+    "label_idx": 0,
+    "group_id": 75
+  },
+  {
+    "rel_path": "Wound_dataset copy/Cut/cut (45).jpg",
+    "label": "Cut",
+    "label_idx": 3,
+    "group_id": 293
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/49_1.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 757
+  },
+  {
+    "rel_path": "Wound_dataset copy/Laseration/laseration (61).jpg",
+    "label": "Laceration",
+    "label_idx": 5,
+    "group_id": 592
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (32).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 121
+  },
+  {
+    "rel_path": "Wound_dataset copy/Burns/case1-burns-to-hand-and-arm-1.jpg",
+    "label": "Burns",
+    "label_idx": 2,
+    "group_id": 238
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/25_2.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 722
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/118_1.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1235
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/117_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1232
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (63).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 151
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/superficial-pressure-ulcer0001.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 947
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/40_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1071
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/63_0.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 776
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/29_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1318
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/orthopaedic-wound-1-5.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1167
+  },
+  {
+    "rel_path": "Wound_dataset copy/Abrasions/abrasions (58).jpg",
+    "label": "Abrasions",
+    "label_idx": 0,
+    "group_id": 51
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/38_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1068
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (38).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 125
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/sloughy-pressure-ulcer-0004.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 914
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/orthopaedic-wound-1-15.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1163
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/pressure-ulcer-on-foot-0052.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 906
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/superficial-pressure-ulcer0004.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 950
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/123_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 330
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/healing-pressure-ulcer-0015.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 839
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (80).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 169
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/52_1.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1369
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/110_2.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1222
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (106).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 88
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/130_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1258
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/39_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1334
+  },
+  {
+    "rel_path": "Wound_dataset copy/Burns/case2-burn-to-arm-6.jpg",
+    "label": "Burns",
+    "label_idx": 2,
+    "group_id": 245
+  },
+  {
+    "rel_path": "Wound_dataset copy/Laseration/laseration (19).jpg",
+    "label": "Laceration",
+    "label_idx": 5,
+    "group_id": 545
+  },
+  {
+    "rel_path": "Wound_dataset copy/Normal/13.jpg",
+    "label": "Normal",
+    "label_idx": 6,
+    "group_id": 600
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (113).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 95
+  },
+  {
+    "rel_path": "Wound_dataset copy/Cut/cut (21).jpg",
+    "label": "Cut",
+    "label_idx": 3,
+    "group_id": 268
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/mirrored_necrotic-pressure-ulcer-0020.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 872
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/8_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 475
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/79_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1132
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/137_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1265
+  },
+  {
+    "rel_path": "Wound_dataset copy/Burns/case3-burn-to-head-showing-healing-3.jpg",
+    "label": "Burns",
+    "label_idx": 2,
+    "group_id": 250
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (109).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 91
+  },
+  {
+    "rel_path": "Wound_dataset copy/Laseration/laseration (12).jpg",
+    "label": "Laceration",
+    "label_idx": 5,
+    "group_id": 538
+  },
+  {
+    "rel_path": "Wound_dataset copy/Normal/47.jpg",
+    "label": "Normal",
+    "label_idx": 6,
+    "group_id": 637
+  },
+  {
+    "rel_path": "Wound_dataset copy/Burns/case7-burn-to-thigh.jpg",
+    "label": "Burns",
+    "label_idx": 2,
+    "group_id": 256
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/144_4.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1281
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/139_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 354
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (107).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 89
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/7_0.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 799
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/56_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1378
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/146_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 364
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/orthopaedic-wound-1-1.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1158
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/52_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 422
+  },
+  {
+    "rel_path": "Wound_dataset copy/Cut/cut (10).jpg",
+    "label": "Cut",
+    "label_idx": 3,
+    "group_id": 258
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/orthopaedic-wound-11.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1173
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/foot-ulcer-0019.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 507
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/orthopaedic-wound-9-2.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1202
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/114_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1012
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (56).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 143
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/117_1.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1233
+  },
+  {
+    "rel_path": "Wound_dataset copy/Abrasions/abrasions (78).jpg",
+    "label": "Abrasions",
+    "label_idx": 0,
+    "group_id": 71
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/54_1.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1376
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/47_2.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1361
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/40_7.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1344
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/sloughy-presure-ulcer-0020.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 945
+  },
+  {
+    "rel_path": "Wound_dataset copy/Abrasions/abrasions (80).jpg",
+    "label": "Abrasions",
+    "label_idx": 0,
+    "group_id": 74
+  },
+  {
+    "rel_path": "Wound_dataset copy/Normal/77.jpg",
+    "label": "Normal",
+    "label_idx": 6,
+    "group_id": 670
+  },
+  {
+    "rel_path": "Wound_dataset copy/Laseration/laseration (57).jpg",
+    "label": "Laceration",
+    "label_idx": 5,
+    "group_id": 587
+  },
+  {
+    "rel_path": "Wound_dataset copy/Normal/12.jpg",
+    "label": "Normal",
+    "label_idx": 6,
+    "group_id": 618
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/54_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1090
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/20_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1306
+  },
+  {
+    "rel_path": "Wound_dataset copy/Laseration/laseration (54).jpg",
+    "label": "Laceration",
+    "label_idx": 5,
+    "group_id": 584
+  },
+  {
+    "rel_path": "Wound_dataset copy/Burns/burns (24).jpg",
+    "label": "Burns",
+    "label_idx": 2,
+    "group_id": 206
+  },
+  {
+    "rel_path": "Wound_dataset copy/Laseration/laseration (15).jpg",
+    "label": "Laceration",
+    "label_idx": 5,
+    "group_id": 541
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/86_0.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 813
+  },
+  {
+    "rel_path": "Wound_dataset copy/Laseration/laseration (5).jpg",
+    "label": "Laceration",
+    "label_idx": 5,
+    "group_id": 579
+  },
+  {
+    "rel_path": "Wound_dataset copy/Burns/burns (34).jpg",
+    "label": "Burns",
+    "label_idx": 2,
+    "group_id": 217
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/110_1.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1221
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/70_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1115
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/treating--pressure-ulcers0004.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 971
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/27_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1317
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/healing-pressure-ulcer-0029.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 850
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/70_1.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 450
+  },
+  {
+    "rel_path": "Wound_dataset copy/Cut/cut (13).jpg",
+    "label": "Cut",
+    "label_idx": 3,
+    "group_id": 261
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/29_0.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 729
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/38_1.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 740
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/90_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1147
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/100_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1204
+  },
+  {
+    "rel_path": "Wound_dataset copy/Abrasions/abrasions (10).jpg",
+    "label": "Abrasions",
+    "label_idx": 0,
+    "group_id": 1
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/34_0.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 735
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/pressure-ulcer-on-neck-004.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 911
+  },
+  {
+    "rel_path": "Wound_dataset copy/Burns/burns (10).jpg",
+    "label": "Burns",
+    "label_idx": 2,
+    "group_id": 191
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/9_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1157
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/pressure-ulcer-on-foot-0027.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 891
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/20_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1044
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/12_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1030
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/130_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 341
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/111_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1008
+  },
+  {
+    "rel_path": "Wound_dataset copy/Abrasions/abrasions (31).jpg",
+    "label": "Abrasions",
+    "label_idx": 0,
+    "group_id": 23
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/foot-ulcer-0029.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 517
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/98_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1447
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/foot-ulcer-0030.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 518
+  },
+  {
+    "rel_path": "Wound_dataset copy/Normal/88.jpg",
+    "label": "Normal",
+    "label_idx": 6,
+    "group_id": 682
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/15_1.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1035
+  },
+  {
+    "rel_path": "Wound_dataset copy/Cut/cut (26).jpg",
+    "label": "Cut",
+    "label_idx": 3,
+    "group_id": 272
+  },
+  {
+    "rel_path": "Wound_dataset copy/Burns/case3-burn-to-head-showing-healing-1.jpg",
+    "label": "Burns",
+    "label_idx": 2,
+    "group_id": 248
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/foot-ulcer-0023.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 511
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/47_1.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1360
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/6_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 448
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/14_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1033
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/30_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1060
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/108_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1004
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/99_0.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 827
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/84_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1424
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/138_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 352
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/sloughy-pressure-ulcer-0013.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 922
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/33_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 400
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/44_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 412
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/healing-pressure-ulcer-0002.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 830
+  },
+  {
+    "rel_path": "Wound_dataset copy/Laseration/laseration (46).jpg",
+    "label": "Laceration",
+    "label_idx": 5,
+    "group_id": 575
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/pressure-ulcer-on-foot-0022.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 886
+  },
+  {
+    "rel_path": "Wound_dataset copy/Normal/23.jpg",
+    "label": "Normal",
+    "label_idx": 6,
+    "group_id": 611
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/49_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 418
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/sloughy-pressure-ulcer-0028.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 936
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/93_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 479
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/53_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1089
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/pressure-ulcer-on-foot-0013.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 880
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/84_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1138
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/11_2.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 702
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/124_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1252
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/6_0.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 784
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/29_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1057
+  },
+  {
+    "rel_path": "Wound_dataset copy/Cut/cut (35).jpg",
+    "label": "Cut",
+    "label_idx": 3,
+    "group_id": 282
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/sloughy-pressure-ulcer-0009.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 918
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/61_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1387
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/foot-ulcer-3-2.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 524
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/7_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1418
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/mirrored_necrotic-pressure-ulcer-0019.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 871
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/137_1.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1266
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/mirrored_necrotic-pressure-ulcer-0001.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 858
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/superficial-pressure-ulcer0017.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 961
+  },
+  {
+    "rel_path": "Wound_dataset copy/Normal/40.jpg",
+    "label": "Normal",
+    "label_idx": 6,
+    "group_id": 630
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/78_1.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1414
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/48_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1079
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (10).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 81
+  },
+  {
+    "rel_path": "Wound_dataset copy/Normal/99.jpg",
+    "label": "Normal",
+    "label_idx": 6,
+    "group_id": 694
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/83_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1423
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/sloughy-pressure-ulcer-0025.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 933
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/foot-ulcer-0007.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 495
+  },
+  {
+    "rel_path": "Wound_dataset copy/Burns/case2-burn-to-arm-4.jpg",
+    "label": "Burns",
+    "label_idx": 2,
+    "group_id": 243
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/foot-ulcer-0002.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 490
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/11_0.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 700
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/100_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 996
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/superficial-pressure-ulcer0022.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 966
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/75_2.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 793
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/119_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 324
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/115_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 320
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/68_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1397
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/124_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 331
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/35_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1326
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/42_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1073
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/89_0.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 816
+  },
+  {
+    "rel_path": "Wound_dataset copy/Laseration/laseration (35).jpg",
+    "label": "Laceration",
+    "label_idx": 5,
+    "group_id": 563
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/69_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1112
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/34_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1064
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (58).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 145
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/49_3.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 759
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/sloughy-pressure-ulcer-0026.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 934
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/137_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 351
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/105_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1211
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/57_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 431
+  },
+  {
+    "rel_path": "Wound_dataset copy/Abrasions/abrasions (3).jpg",
+    "label": "Abrasions",
+    "label_idx": 0,
+    "group_id": 21
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (67).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 161
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/59_0.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1382
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/7_0.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 461
+  },
+  {
+    "rel_path": "Wound_dataset copy/Pressure Wounds/healing-pressure-ulcer-0016.jpg",
+    "label": "Pressure Wounds",
+    "label_idx": 7,
+    "group_id": 840
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (90).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 180
+  },
+  {
+    "rel_path": "Wound_dataset copy/Bruises/bruises (8).jpg",
+    "label": "Bruises",
+    "label_idx": 1,
+    "group_id": 168
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/5_0.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1096
+  },
+  {
+    "rel_path": "Wound_dataset copy/Diabetic Wounds/foot-ulcer-0012.jpg",
+    "label": "Diabetic Wounds",
+    "label_idx": 4,
+    "group_id": 500
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/39_1.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1335
+  },
+  {
+    "rel_path": "Wound_dataset copy/Abrasions/abrasions (11).jpg",
+    "label": "Abrasions",
+    "label_idx": 0,
+    "group_id": 2
+  },
+  {
+    "rel_path": "Wound_dataset copy/Surgical Wounds/29_1.jpg",
+    "label": "Surgical Wounds",
+    "label_idx": 8,
+    "group_id": 1058
+  },
+  {
+    "rel_path": "Wound_dataset copy/Burns/burns (11).jpg",
+    "label": "Burns",
+    "label_idx": 2,
+    "group_id": 192
+  },
+  {
+    "rel_path": "Wound_dataset copy/Venous Wounds/53_1.jpg",
+    "label": "Venous Wounds",
+    "label_idx": 9,
+    "group_id": 1371
+  }
+]
